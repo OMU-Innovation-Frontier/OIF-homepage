@@ -24,8 +24,8 @@ const meetings = [
     body: "それぞれが、いま取り組んでいることと、詰まっているところを報告します。詰まっているところは、その場で相談します。",
   },
   {
-    title: "集まって作業する回",
-    body: "同じ場所で、それぞれの作業を進めます。分からないことがあれば、近くのメンバーに聞けます。",
+    title: "作業する回",
+    body: "Google Meet をつないで、それぞれの作業を進めます。分からないことがあれば、その場で聞けます。",
   },
 ];
 
@@ -141,7 +141,7 @@ export default function HomeClient() {
           <JoinSteps />
         </StepBlock>
 
-        <StepBlock title="Discord で選ぶ項目" lead="Discord に入ると、次の2つを選択肢から選びます。選んだ内容に合わせてロールが付きます。">
+        <StepBlock title="Discord で選ぶ項目" lead="Discord に入ると、所属と入学年度を選びます。選ぶと、ロールが自動で付きます。">
           <RoleChoices />
         </StepBlock>
 
@@ -185,7 +185,7 @@ export default function HomeClient() {
 
         <StepBlock
           title="OIF学習の進め方"
-          lead="勉強・制作のメンバー向けの学習プログラムです。学ぶ順番とやることをまとめています。"
+          lead="制作・勉強のメンバー向けの学習プログラムです。学ぶ順番とやることをまとめています。"
         >
           <ol className="grid gap-3 md:grid-cols-3">
             {learnStages.map((st, n) => (
@@ -202,7 +202,7 @@ export default function HomeClient() {
           </p>
 
           <p className="mt-4 text-sm leading-relaxed text-ink/65">
-            OIF学習は、Discord で勉強・制作のロールが付くと使えるようになります。進めるにはパソコンが必要です。期限はありません。
+            OIF学習は、Discord で制作・勉強のロールが付くと使えるようになります。進めるにはパソコンが必要です。期限はありません。
           </p>
           <Link href="/learn/" className="mt-6 inline-flex items-center gap-1 text-sm font-bold underline underline-offset-4">
             Noema と OIF学習について詳しく見る
@@ -212,7 +212,7 @@ export default function HomeClient() {
 
       {/* ============ 03 つくる ============ */}
       <StepSection step={stepBuild}>
-        <StepBlock title="週1回の定例会" lead="定例会には2種類の回があります。">
+        <StepBlock title="週1回の定例会" lead="定例会は Google Meet で開きます。2種類の回があります。">
           <div className="grid gap-4 sm:grid-cols-2">
             {meetings.map((m) => (
               <div key={m.title} className="rounded-2xl border border-ink/10 bg-white p-5">
@@ -322,7 +322,7 @@ export default function HomeClient() {
             <div>
               <h2 className="text-2xl md:text-3xl font-black leading-snug">参加について</h2>
               <p className="mt-3 leading-relaxed text-ink/70">
-                Discord に入って、所属とやりたいことを選んでください。会費はかかりません。Discord を使ったことがない人は、
+                Discord に入って、所属と入学年度を選び、アンケートに答えてください。会費はかかりません。Discord を使ったことがない人は、
                 <Link href="/join/#discord-account" className="font-bold underline underline-offset-4">アカウントの作り方</Link>
                 を見てください。
               </p>

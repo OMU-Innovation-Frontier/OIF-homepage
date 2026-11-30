@@ -11,7 +11,7 @@ import { learnGoal, learnNote, learnStages, learnSupport } from "@/lib/oif-learn
 export const metadata: Metadata = {
   title: "Noema と OIF学習 | OIF 大阪公立大学のAIサークル",
   description:
-    "OIF（OMU Innovation Frontier）での学び方。だれでも読める技術メディア Noema と、勉強・制作のメンバー向けの学習プログラム「OIF学習」について。",
+    "OIF（OMU Innovation Frontier）での学び方。だれでも読める技術メディア Noema と、制作・勉強のメンバー向けの学習プログラム「OIF学習」について。",
   alternates: {
     canonical: "https://oif-ai.com/learn/",
   },
@@ -29,7 +29,7 @@ const compare = [
   {
     name: "OIF学習",
     rows: [
-      ["だれが使うか", "勉強・制作のメンバー"],
+      ["だれが使うか", "制作・勉強のメンバー"],
       ["形", "学ぶ順番と課題をまとめた学習プログラム"],
       ["進め方", "基礎編から始めて、興味に合わせたコースに進みます"],
     ],
@@ -41,7 +41,7 @@ export default function LearnPage() {
     <div className="bg-canvas text-ink">
       <PageHeader
         title="Noema と OIF学習"
-        lead="OIF では、技術メディア「Noema」と、学習プログラム「OIF学習」の2つを使って学びます。Noema はだれでも読めます。OIF学習は、勉強・制作のメンバーが使います。"
+        lead="OIF では、技術メディア「Noema」と、学習プログラム「OIF学習」の2つを使って学びます。Noema はだれでも読めます。OIF学習は、制作・勉強のメンバーが使います。"
       />
 
       {/* 2つの違い */}
@@ -145,7 +145,7 @@ export default function LearnPage() {
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 py-14 md:py-20 grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <Reveal>
-              <p className="text-sm font-bold text-ink/50">勉強・制作のメンバー向け</p>
+              <p className="text-sm font-bold text-ink/50">制作・勉強のメンバー向け</p>
               <h2 className="mt-2 text-3xl md:text-4xl font-black leading-snug">OIF学習</h2>
               <p className="mt-5 text-base md:text-lg leading-loose text-ink/75">
                 OIF学習は、AI に興味はあるけれど何から始めればよいか分からない人のための学習プログラムです。プログラミングをしたことがなくても始められます。
@@ -190,7 +190,7 @@ export default function LearnPage() {
             <div className="rounded-2xl border border-ink/10 bg-canvas p-5 md:p-6">
               <h3 className="text-lg font-black">使い始めるには</h3>
               <p className="mt-2 text-sm md:text-base leading-relaxed text-ink/75">
-                OIF学習は、Discord で勉強・制作のロールが付くと使えるようになります。ロールは、Discord に入ったときの質問で「勉強・制作」を選ぶと付きます。
+                OIF学習は、Discord で制作・勉強のロールが付くと使えるようになります。ロールは、Discord でアンケートに答えて自己紹介をすると、運営が付けます。
               </p>
               <Link
                 href="/join/#flow"
