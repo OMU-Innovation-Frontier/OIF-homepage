@@ -25,6 +25,26 @@ export interface LTEvent {
 
 export const ltEvents: LTEvent[] = [
   {
+    slug: "lt-2026-11-19",
+    title: "第3回 LT会",
+    date: "2026-11-19",
+    dateLabel: "2026.11.19 (木)",
+    place: "中百舌鳥キャンパス スマートエネルギー棟",
+    summary: "対面と Google Meet の両方で開催しました。",
+    photos: [],
+    talks: [],
+  },
+  {
+    slug: "lt-2026-07-08",
+    title: "第2回 LT会",
+    date: "2026-07-08",
+    dateLabel: "2026.07.08 (水)",
+    place: "",
+    summary: "",
+    photos: [],
+    talks: [],
+  },
+  {
     slug: "lt-2026-07-01",
     title: "第1回 LT会",
     date: "2026-07-01",

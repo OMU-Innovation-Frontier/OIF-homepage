@@ -4,7 +4,7 @@
 export interface Member {
   /** 表示する名前（ニックネーム可） */
   name: string;
-  /** 運営・勉強・制作など */
+  /** 運営・制作・勉強など */
   role: string;
   /** 本人が書いたひとこと */
   comment?: string;

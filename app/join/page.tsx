@@ -67,7 +67,7 @@ export default function JoinPage() {
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 py-14 md:py-20 grid gap-8 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
             <SectionHeading title="参加の流れ">
-              <p>Discord に入ったあと、所属とやりたいことを選択肢から選びます。選んだ内容に合わせてロールが付きます。</p>
+              <p>Discord に入ったら所属と入学年度を選び、アンケートと自己紹介に進みます。制作・勉強のロールは運営が付けます。</p>
             </SectionHeading>
             <div className="mt-8 hidden lg:block">
               <DiscordCTA location="join_steps" variant="brand" size="md" label="Discord に参加する" />

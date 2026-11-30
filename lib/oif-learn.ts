@@ -27,7 +27,7 @@ export interface LearnStage {
 export const learnStages: LearnStage[] = [
   {
     name: "基礎編",
-    body: "勉強・制作のメンバー全員が最初に進めます。AI を使って小さなものをつくりながら、基本的な使い方を学びます。",
+    body: "制作・勉強のメンバー全員が最初に進めます。AI を使って小さなものをつくりながら、基本的な使い方を学びます。",
   },
   {
     name: "コースを選ぶ",

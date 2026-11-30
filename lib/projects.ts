@@ -62,7 +62,7 @@ export const projects: Project[] = [
     slug: "samurai",
     name: "samurAI",
     tagline: "ノーコードで学ぶ機械学習",
-    status: "開発・運用中",
+    status: "開発終了",
     image: "/images/samurai-screenshot.webp",
     summary:
       "コードを書かずに機械学習の本質を体験できる学習アプリ。データの前処理からモデル構築・評価までをゲーム感覚で学べる。",
