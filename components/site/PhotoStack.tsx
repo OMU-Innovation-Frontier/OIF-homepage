@@ -1,4 +1,4 @@
-import Image from "next/image";
+import SiteImage from "@/components/site/SiteImage";
 
 interface Photo {
   src: string;
@@ -23,7 +23,7 @@ export default function PhotoStack({ photos }: { photos: Photo[] }) {
           className={`absolute block overflow-hidden rounded-xl border-4 border-white bg-white shadow-card ${placements[i]}`}
         >
           <span className="relative block aspect-[4/3]">
-            <Image src={p.src} alt={p.alt} fill sizes="(max-width: 640px) 46vw, 18rem" className="object-cover" />
+            <SiteImage src={p.src} alt={p.alt} fill sizes="(max-width: 640px) 46vw, 18rem" className="object-cover" />
           </span>
         </span>
       ))}

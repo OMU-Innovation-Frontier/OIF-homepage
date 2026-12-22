@@ -9,6 +9,8 @@
 # next.js
 /.next/
 /out/
+/public/_previews/
+/.image-previews.json
 
 # production
 /build

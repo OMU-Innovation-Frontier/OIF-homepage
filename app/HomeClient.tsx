@@ -1,11 +1,12 @@
 import Link from "next/link";
-import Image from "next/image";
+import SiteImage from "@/components/site/SiteImage";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { flowSteps } from "@/lib/flow";
 import { discordAbout } from "@/lib/join";
 import { learnNote, learnStages } from "@/lib/oif-learn";
 import { projects } from "@/lib/projects";
-import { achievements } from "@/lib/achievements";
+import { activities } from "@/lib/activities";
+import ActivityCards from "@/components/site/ActivityCards";
 import { pastSessions } from "@/lib/archive";
 import { ltEvents } from "@/lib/lt-events";
 import { newsItems } from "@/lib/news";
@@ -30,9 +31,9 @@ const meetings = [
 ];
 
 const pastEvents = [
-  ...pastSessions.map((s) => ({ date: s.date, title: s.title, href: s.materialHref, label: s.materialLabel })),
-  ...ltEvents.map((lt) => ({ date: lt.date.replaceAll("-", "."), title: lt.title, href: undefined, label: undefined })),
-].sort((a, b) => b.date.localeCompare(a.date));
+  ...pastSessions.map((s) => ({ date: s.date, dateLabel: s.date, title: s.title, href: s.materialHref, label: s.materialLabel })),
+  ...ltEvents.map((lt) => ({ date: lt.date.replaceAll("-", "."), dateLabel: lt.dateLabel.split(" ")[0], title: lt.title, href: undefined, label: undefined })),
+].sort((a, b) => b.date.padEnd(10, "9").localeCompare(a.date.padEnd(10, "9")));
 
 const heroSlides = [
   { src: "/images/lt/lt1-02.webp", alt: "発表するメンバー" },
@@ -163,7 +164,7 @@ export default function HomeClient() {
             className="group grid overflow-hidden rounded-2xl border border-ink/10 bg-canvas sm:grid-cols-5 hover:border-ink/30 transition-colors"
           >
             <span className="relative block aspect-[16/10] sm:col-span-2 sm:aspect-auto border-b sm:border-b-0 sm:border-r border-ink/10 bg-white">
-              <Image
+              <SiteImage
                 src="/images/noema-screenshot.webp"
                 alt="Noema のシリーズ一覧の画面"
                 fill
@@ -224,7 +225,7 @@ export default function HomeClient() {
         </StepBlock>
 
         <StepBlock title="メンバーがつくったもの">
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="grid gap-4 md:grid-cols-2">
             {projects.map((p) => (
               <Link
                 key={p.slug}
@@ -233,12 +234,12 @@ export default function HomeClient() {
               >
                 {p.image && (
                   <span className="relative block aspect-[16/10] overflow-hidden border-b border-ink/10">
-                    <Image
+                    <SiteImage
                       src={p.image}
                       alt={`${p.name} の画面`}
                       fill
-                      sizes="(max-width: 768px) 100vw, 20rem"
-                      className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-500 ease-smooth"
+                      sizes="(min-width: 1024px) 22rem, (min-width: 768px) 43vw, calc(100vw - 48px)"
+                      className={p.showFullImage ? "object-contain" : "object-cover object-top group-hover:scale-[1.03] transition-transform duration-500 ease-smooth"}
                     />
                   </span>
                 )}
@@ -255,16 +256,11 @@ export default function HomeClient() {
 
       {/* ============ 04 発表する ============ */}
       <StepSection step={stepPresent} tone="white">
-        <StepBlock title="メンバーの実績">
-          <ul className="grid gap-4 sm:grid-cols-2">
-            {achievements.map((a) => (
-              <li key={a.title} className="rounded-2xl border border-ink/10 bg-canvas p-5">
-                <span className="inline-block rounded-full border border-ink/25 px-3 py-0.5 text-xs font-bold">{a.category}</span>
-                <p className="mt-3 font-bold leading-relaxed">{a.title}</p>
-                <p className="mt-1 text-sm leading-relaxed text-ink/70">{a.detail}</p>
-              </li>
-            ))}
-          </ul>
+        <StepBlock title="最近の活動">
+          <ActivityCards entries={activities.slice(0, 4)} />
+          <Link href="/activities/" className="mt-6 inline-block font-bold underline underline-offset-4">
+            活動をすべて見る →
+          </Link>
         </StepBlock>
 
         <div id="archive" className="scroll-mt-24">
@@ -272,7 +268,7 @@ export default function HomeClient() {
             <ul className="divide-y divide-ink/10 border-y border-ink/10">
               {pastEvents.map((e) => (
                 <li key={`${e.date}-${e.title}`} className="flex flex-col gap-1 py-4 sm:flex-row sm:items-center sm:gap-6">
-                  <time className="w-24 shrink-0 text-sm font-bold text-ink/50">{e.date}</time>
+                  <time className="w-24 shrink-0 text-sm font-bold text-ink/50">{e.dateLabel}</time>
                   <span className="flex-1 font-bold">{e.title}</span>
                   {e.href && (
                     <a
