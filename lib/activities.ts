@@ -101,8 +101,8 @@ export const activities: Activity[] = [
   {
     slug: "devfest-2026",
     cover: {
-      src: "/images/activities/devfest.webp", width: 636, height: 420,
-      alt: "大阪大会の会場でモニターを囲むメンバー",
+      src: "/images/activities/devfest-kindsignal.webp", width: 1600, height: 1000,
+      alt: "大阪大会で KindSignal を発表するメンバー2人と、アプリの画面を映したモニター",
       caption: "DevFest GDGoC Japan Hackathon 2026 大阪大会の会場にて",
     },
     date: "2026.11.14",
