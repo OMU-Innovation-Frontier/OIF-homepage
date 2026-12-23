@@ -5,6 +5,7 @@ export interface Project {
   status: string;
   href?: string;
   image?: string;
+  showFullImage?: boolean;
   images?: string[];
   summary: string;
   challenge: string;
@@ -39,7 +40,7 @@ export const projects: Project[] = [
   {
     slug: "noema",
     name: "Noema",
-    tagline: "AIでできることと、その仕組みを、具体例から解説する技術メディア",
+    tagline: "AI の仕組みを具体例から学べる技術メディア。記事を執筆・編集する画面や、記事について質問できる機能も開発しました。",
     status: "公開中",
     href: "https://noema-learn.uk/",
     image: "/images/noema-screenshot.webp",
@@ -77,6 +78,23 @@ export const projects: Project[] = [
     outcome: [
       "大阪信用金庫主催 O-BUCs（学生ビジネスプランコンテスト）でファイナル進出",
       "ノーコードML学習プラットフォームとして評価",
+    ],
+  },
+  {
+    slug: "minutes",
+    name: "Minutes",
+    image: "/images/minutes.png",
+    showFullImage: true,
+    tagline: "会議の音声を文字に起こし、決まったことと次にやることを整理する議事録ツールです。",
+    status: "開発中",
+    summary: "会議中は話し合いに集中し、終わったらすぐに決定事項を振り返れるようにするのが目標です。",
+    challenge: "会話をすべて文字に起こしても、長いやり取りから決定事項や次の作業を探し出すには時間がかかります。",
+    approach: [
+      "会議の音声を文字に起こし、途中でも議論の要点を確認できるようにする",
+      "会議が終わったら、要約、決定事項、次にやることを分けて表示する",
+    ],
+    outcome: [
+      "議事録を履歴から読み返したり、PDF で書き出したりできる画面を試作しました。",
     ],
   },
 ];

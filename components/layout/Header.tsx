@@ -9,6 +9,7 @@ import { Menu, X } from "lucide-react";
 const navItems = [
   { label: "トップ", href: "/" },
   { label: "OIFについて", href: "/about/" },
+  { label: "活動", href: "/activities/" },
   { label: "Noema・OIF学習", href: "/learn/" },
   { label: "お知らせ", href: "/news/" },
 ];
@@ -54,10 +55,10 @@ export default function Header() {
             aria-label="OIF トップ"
           >
             <Image
-              src="/logo-mark.png"
+              src="/logo-mark-small.webp"
               alt=""
-              width={412}
-              height={406}
+              width={120}
+              height={118}
               className="h-9 w-auto md:h-10 transition-transform duration-[800ms] ease-smooth group-hover:rotate-[360deg]"
               priority
             />

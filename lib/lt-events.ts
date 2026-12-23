@@ -25,23 +25,33 @@ export interface LTEvent {
 
 export const ltEvents: LTEvent[] = [
   {
+    slug: "lt-2026-12-10",
+    title: "第4回 LT会",
+    date: "2026-12-10",
+    dateLabel: "2026.12.10 (木)",
+    place: "",
+    summary: "Theta の紹介に続き、神経細胞が信号を出すときの変化を、グラフ上の点の動きで説明しました。",
+    photos: [{ src: "/images/activities/lt-neuron.webp", alt: "神経細胞の変化をグラフで説明する発表" }],
+    talks: [],
+  },
+  {
     slug: "lt-2026-11-19",
     title: "第3回 LT会",
     date: "2026-11-19",
     dateLabel: "2026.11.19 (木)",
     place: "中百舌鳥キャンパス スマートエネルギー棟",
-    summary: "対面と Google Meet の両方で開催しました。",
+    summary: "AI ツールが意図せず外部に情報を送るのを防ぐ仕組みを紹介しました。会場と Google Meet の両方から参加できる形で開きました。",
     photos: [],
     talks: [],
   },
   {
-    slug: "lt-2026-07-08",
+    slug: "lt-2026-07-second",
     title: "第2回 LT会",
-    date: "2026-07-08",
-    dateLabel: "2026.07.08 (水)",
+    date: "2026-07",
+    dateLabel: "2026年7月",
     place: "",
-    summary: "",
-    photos: [],
+    summary: "Sakana Fugu で複数の AI モデルを使い分ける方法と、Claude Code をサークル運営に活用する例を紹介しました。",
+    photos: [{ src: "/images/activities/lt-discussion.webp", alt: "第2回 LT会で机を囲んで話し合うメンバー" }],
     talks: [],
   },
   {
@@ -51,7 +61,7 @@ export const ltEvents: LTEvent[] = [
     dateLabel: "2026.07.01 (水)",
     place: "中百舌鳥キャンパス スマートエネルギー棟",
     summary:
-      "中百舌鳥キャンパスのスマートエネルギー棟にて「第1回 LT（ライトニングトーク）会」を開催しました。メンバーそれぞれが今挑戦していることの共有や、OIFという組織を今後どう盛り上げていくかなど、非常に実りあるディスカッションの場となりました。",
+      "OIF の今後について話し合い、Siri AI と、神経細胞の働きを単純化した「形式ニューロン」を紹介しました。",
     photos: [
       { src: "/images/lt/lt1-01.webp", alt: "第1回LT会の発表の様子（Siri AI）" },
       { src: "/images/lt/lt1-02.webp", alt: "第1回LT会の発表の様子（形式ニューロン）" },
