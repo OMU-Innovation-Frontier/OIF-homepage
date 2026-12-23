@@ -1,3 +1,4 @@
+import { activities } from '@/lib/activities'
 import { MetadataRoute } from 'next'
 import { getAllPosts } from '@/lib/blog'
 import { getAllProjects } from '@/lib/projects'
@@ -10,11 +11,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${base}/`, lastModified: new Date() },
     { url: `${base}/about/`, lastModified: new Date() },
+    { url: `${base}/activities/`, lastModified: new Date() },
     { url: `${base}/learn/`, lastModified: new Date() },
     { url: `${base}/blog/`, lastModified: new Date() },
     { url: `${base}/join/`, lastModified: new Date() },
     { url: `${base}/news/`, lastModified: new Date() },
   ]
+
+  const activityRoutes = activities.map(({ slug }) => ({ url: `${base}/activities/${slug}/` }))
 
   const blogRoutes: MetadataRoute.Sitemap = getAllPosts().map((p) => ({
     url: `${base}/blog/${p.slug}/`,
@@ -26,5 +30,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
   }))
 
-  return [...staticRoutes, ...blogRoutes, ...projectRoutes]
+  return [...staticRoutes, ...activityRoutes, ...blogRoutes, ...projectRoutes]
 }

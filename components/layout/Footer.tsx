@@ -11,6 +11,7 @@ const socialLinks = [
 const navLinks = [
   { label: "トップ", href: "/" },
   { label: "OIFについて", href: "/about/" },
+  { label: "活動", href: "/activities/" },
   { label: "Noema・OIF学習", href: "/learn/" },
   { label: "お知らせ", href: "/news/" },
   { label: "参加について", href: "/join/" },

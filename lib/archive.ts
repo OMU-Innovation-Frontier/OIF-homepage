@@ -35,8 +35,6 @@ export const pastSessions: PastSession[] = [
     title: "Vibe Codingワークショップ",
     description:
       "AI を使った開発のやり方を説明したあと、一人ひとりが自分のアイデアからアプリやホームページをつくりました。",
-    materialLabel: "活動レポート",
-    materialHref: "https://www.omu.ac.jp/i-academy/info/activity/entry-105828.html",
     image: "/images/vibe-coding-workshop.webp",
     imageAlt: "Vibe Codingワークショップの様子",
   },

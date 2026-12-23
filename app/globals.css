@@ -236,7 +236,10 @@ html {
   .hero-slide {
     animation: none !important;
   }
-  .hero-slide:first-child {
+  .hero-slide:first-of-type {
     opacity: 1;
+  }
+  .hero-slide:not(:first-of-type) {
+    display: none;
   }
 }
